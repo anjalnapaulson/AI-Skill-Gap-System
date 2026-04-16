@@ -1,0 +1,1156 @@
+course_name,skill_covered,difficulty,platform,duration_hours
+.NET - Beginner Certification Course,.net,Beginner,Coursera,23
+.NET - Intermediate Certification Course,.net,Intermediate,Coursera,58
+.NET - Advanced Certification Course,.net,Advanced,Udemy,28
+.NET Architecture - Beginner Certification Course,.net architecture,Beginner,edX,58
+.NET Architecture - Intermediate Certification Course,.net architecture,Intermediate,Coursera,30
+.NET Architecture - Advanced Certification Course,.net architecture,Advanced,edX,29
+API Architecture - Beginner Certification Course,api architecture,Beginner,Coursera,30
+API Architecture - Intermediate Certification Course,api architecture,Intermediate,Udemy,23
+API Architecture - Advanced Certification Course,api architecture,Advanced,Coursera,49
+API Integration - Beginner Certification Course,api integration,Beginner,Udemy,48
+API Integration - Intermediate Certification Course,api integration,Intermediate,Udemy,23
+API Integration - Advanced Certification Course,api integration,Advanced,Udemy,21
+API Performance - Beginner Certification Course,api performance,Beginner,Udemy,31
+API Performance - Intermediate Certification Course,api performance,Intermediate,Udemy,20
+API Performance - Advanced Certification Course,api performance,Advanced,Udemy,23
+ASP.NET - Beginner Certification Course,asp.net,Beginner,Udemy,30
+ASP.NET - Intermediate Certification Course,asp.net,Intermediate,edX,25
+ASP.NET - Advanced Certification Course,asp.net,Advanced,edX,34
+ASP.NET Core - Beginner Certification Course,asp.net core,Beginner,Udemy,55
+ASP.NET Core - Intermediate Certification Course,asp.net core,Intermediate,Udemy,48
+ASP.NET Core - Advanced Certification Course,asp.net core,Advanced,Udemy,27
+AWS - Beginner Certification Course,aws,Beginner,edX,53
+AWS - Intermediate Certification Course,aws,Intermediate,Udemy,37
+AWS - Advanced Certification Course,aws,Advanced,Coursera,35
+AWS Services - Beginner Certification Course,aws services,Beginner,edX,20
+AWS Services - Intermediate Certification Course,aws services,Intermediate,edX,51
+AWS Services - Advanced Certification Course,aws services,Advanced,edX,50
+Accessibility - Beginner Certification Course,accessibility,Beginner,Coursera,35
+Accessibility - Intermediate Certification Course,accessibility,Intermediate,Udemy,38
+Accessibility - Advanced Certification Course,accessibility,Advanced,Udemy,52
+Active Directory - Beginner Certification Course,active directory,Beginner,edX,44
+Active Directory - Intermediate Certification Course,active directory,Intermediate,Coursera,44
+Active Directory - Advanced Certification Course,active directory,Advanced,Udemy,36
+Advanced AI Models - Beginner Certification Course,advanced ai models,Beginner,edX,36
+Advanced AI Models - Intermediate Certification Course,advanced ai models,Intermediate,Coursera,60
+Advanced AI Models - Advanced Certification Course,advanced ai models,Advanced,edX,23
+Advanced AWS Services - Beginner Certification Course,advanced aws services,Beginner,Coursera,20
+Advanced AWS Services - Intermediate Certification Course,advanced aws services,Intermediate,Coursera,33
+Advanced AWS Services - Advanced Certification Course,advanced aws services,Advanced,Udemy,57
+Advanced Analytics - Beginner Certification Course,advanced analytics,Beginner,Coursera,50
+Advanced Analytics - Intermediate Certification Course,advanced analytics,Intermediate,Coursera,36
+Advanced Analytics - Advanced Certification Course,advanced analytics,Advanced,Udemy,54
+Advanced C++ - Beginner Certification Course,advanced c++,Beginner,edX,48
+Advanced C++ - Intermediate Certification Course,advanced c++,Intermediate,Udemy,35
+Advanced C++ - Advanced Certification Course,advanced c++,Advanced,Udemy,45
+Advanced CV Models - Beginner Certification Course,advanced cv models,Beginner,Coursera,52
+Advanced CV Models - Intermediate Certification Course,advanced cv models,Intermediate,edX,22
+Advanced CV Models - Advanced Certification Course,advanced cv models,Advanced,Coursera,29
+Advanced Exploitation - Beginner Certification Course,advanced exploitation,Beginner,Udemy,48
+Advanced Exploitation - Intermediate Certification Course,advanced exploitation,Intermediate,Udemy,54
+Advanced Exploitation - Advanced Certification Course,advanced exploitation,Advanced,edX,37
+Advanced Generative Models - Beginner Certification Course,advanced generative models,Beginner,edX,54
+Advanced Generative Models - Intermediate Certification Course,advanced generative models,Intermediate,Coursera,25
+Advanced Generative Models - Advanced Certification Course,advanced generative models,Advanced,edX,45
+Advanced Issue Resolution - Beginner Certification Course,advanced issue resolution,Beginner,Udemy,41
+Advanced Issue Resolution - Intermediate Certification Course,advanced issue resolution,Intermediate,Udemy,57
+Advanced Issue Resolution - Advanced Certification Course,advanced issue resolution,Advanced,Coursera,36
+Advanced JavaScript - Beginner Certification Course,advanced javascript,Beginner,Udemy,42
+Advanced JavaScript - Intermediate Certification Course,advanced javascript,Intermediate,Coursera,49
+Advanced JavaScript - Advanced Certification Course,advanced javascript,Advanced,Udemy,22
+Advanced Machine Learning - Beginner Certification Course,advanced machine learning,Beginner,edX,34
+Advanced Machine Learning - Intermediate Certification Course,advanced machine learning,Intermediate,Coursera,54
+Advanced Machine Learning - Advanced Certification Course,advanced machine learning,Advanced,Udemy,47
+Advanced NLP Models - Beginner Certification Course,advanced nlp models,Beginner,Coursera,47
+Advanced NLP Models - Intermediate Certification Course,advanced nlp models,Intermediate,edX,59
+Advanced NLP Models - Advanced Certification Course,advanced nlp models,Advanced,Udemy,20
+Advanced Penetration Testing - Beginner Certification Course,advanced penetration testing,Beginner,Udemy,25
+Advanced Penetration Testing - Intermediate Certification Course,advanced penetration testing,Intermediate,edX,28
+Advanced Penetration Testing - Advanced Certification Course,advanced penetration testing,Advanced,Coursera,60
+Advanced Programming - Beginner Certification Course,advanced programming,Beginner,Udemy,47
+Advanced Programming - Intermediate Certification Course,advanced programming,Intermediate,Udemy,60
+Advanced Programming - Advanced Certification Course,advanced programming,Advanced,Coursera,24
+Advanced Prompt Engineering - Beginner Certification Course,advanced prompt engineering,Beginner,edX,23
+Advanced Prompt Engineering - Intermediate Certification Course,advanced prompt engineering,Intermediate,edX,23
+Advanced Prompt Engineering - Advanced Certification Course,advanced prompt engineering,Advanced,Coursera,30
+Aggregation - Beginner Certification Course,aggregation,Beginner,Udemy,33
+Aggregation - Intermediate Certification Course,aggregation,Intermediate,Udemy,27
+Aggregation - Advanced Certification Course,aggregation,Advanced,edX,32
+Agile - Beginner Certification Course,agile,Beginner,Coursera,32
+Agile - Intermediate Certification Course,agile,Intermediate,Udemy,34
+Agile - Advanced Certification Course,agile,Advanced,edX,57
+Agile Facilitation - Beginner Certification Course,agile facilitation,Beginner,edX,41
+Agile Facilitation - Intermediate Certification Course,agile facilitation,Intermediate,Udemy,43
+Agile Facilitation - Advanced Certification Course,agile facilitation,Advanced,Coursera,23
+Agile Methodologies - Beginner Certification Course,agile methodologies,Beginner,Udemy,58
+Agile Methodologies - Intermediate Certification Course,agile methodologies,Intermediate,edX,37
+Agile Methodologies - Advanced Certification Course,agile methodologies,Advanced,edX,26
+Agile Practices - Beginner Certification Course,agile practices,Beginner,Coursera,24
+Agile Practices - Intermediate Certification Course,agile practices,Intermediate,edX,27
+Agile Practices - Advanced Certification Course,agile practices,Advanced,Coursera,58
+Airflow - Beginner Certification Course,airflow,Beginner,Coursera,23
+Airflow - Intermediate Certification Course,airflow,Intermediate,edX,55
+Airflow - Advanced Certification Course,airflow,Advanced,Coursera,58
+Android Architecture - Beginner Certification Course,android architecture,Beginner,Udemy,60
+Android Architecture - Intermediate Certification Course,android architecture,Intermediate,edX,49
+Android Architecture - Advanced Certification Course,android architecture,Advanced,Coursera,34
+Android SDK - Beginner Certification Course,android sdk,Beginner,Coursera,41
+Android SDK - Intermediate Certification Course,android sdk,Intermediate,Coursera,33
+Android SDK - Advanced Certification Course,android sdk,Advanced,Coursera,41
+Angular - Beginner Certification Course,angular,Beginner,Udemy,55
+Angular - Intermediate Certification Course,angular,Intermediate,edX,26
+Angular - Advanced Certification Course,angular,Advanced,edX,60
+App Deployment - Beginner Certification Course,app deployment,Beginner,Udemy,46
+App Deployment - Intermediate Certification Course,app deployment,Intermediate,Udemy,44
+App Deployment - Advanced Certification Course,app deployment,Advanced,Udemy,33
+App Security - Beginner Certification Course,app security,Beginner,edX,24
+App Security - Intermediate Certification Course,app security,Intermediate,Udemy,35
+App Security - Advanced Certification Course,app security,Advanced,edX,32
+Application Security - Beginner Certification Course,application security,Beginner,Coursera,55
+Application Security - Intermediate Certification Course,application security,Intermediate,Coursera,39
+Application Security - Advanced Certification Course,application security,Advanced,Coursera,56
+Architecture Design - Beginner Certification Course,architecture design,Beginner,Udemy,59
+Architecture Design - Intermediate Certification Course,architecture design,Intermediate,edX,54
+Architecture Design - Advanced Certification Course,architecture design,Advanced,Udemy,53
+Async Programming - Beginner Certification Course,async programming,Beginner,edX,32
+Async Programming - Intermediate Certification Course,async programming,Intermediate,edX,52
+Async Programming - Advanced Certification Course,async programming,Advanced,edX,59
+Authentication - Beginner Certification Course,authentication,Beginner,Coursera,38
+Authentication - Intermediate Certification Course,authentication,Intermediate,edX,37
+Authentication - Advanced Certification Course,authentication,Advanced,edX,44
+Automation - Beginner Certification Course,automation,Beginner,Udemy,38
+Automation - Intermediate Certification Course,automation,Intermediate,Udemy,25
+Automation - Advanced Certification Course,automation,Advanced,edX,46
+Automation Architecture - Beginner Certification Course,automation architecture,Beginner,Udemy,40
+Automation Architecture - Intermediate Certification Course,automation architecture,Intermediate,Coursera,31
+Automation Architecture - Advanced Certification Course,automation architecture,Advanced,edX,30
+Automation Framework Design - Beginner Certification Course,automation framework design,Beginner,Coursera,39
+Automation Framework Design - Intermediate Certification Course,automation framework design,Intermediate,Udemy,29
+Automation Framework Design - Advanced Certification Course,automation framework design,Advanced,Udemy,59
+Azure - Beginner Certification Course,azure,Beginner,Coursera,43
+Azure - Intermediate Certification Course,azure,Intermediate,Coursera,20
+Azure - Advanced Certification Course,azure,Advanced,Coursera,20
+Azure Architecture - Beginner Certification Course,azure architecture,Beginner,Coursera,38
+Azure Architecture - Intermediate Certification Course,azure architecture,Intermediate,Coursera,28
+Azure Architecture - Advanced Certification Course,azure architecture,Advanced,edX,43
+BI Architecture - Beginner Certification Course,bi architecture,Beginner,Udemy,60
+BI Architecture - Intermediate Certification Course,bi architecture,Intermediate,edX,32
+BI Architecture - Advanced Certification Course,bi architecture,Advanced,edX,60
+Backup - Beginner Certification Course,backup,Beginner,edX,43
+Backup - Intermediate Certification Course,backup,Intermediate,edX,22
+Backup - Advanced Certification Course,backup,Advanced,Coursera,27
+Basic OOP - Beginner Certification Course,basic oop,Beginner,edX,45
+Basic OOP - Intermediate Certification Course,basic oop,Intermediate,Udemy,43
+Basic OOP - Advanced Certification Course,basic oop,Advanced,Udemy,44
+Big Data Architecture - Beginner Certification Course,big data architecture,Beginner,Coursera,53
+Big Data Architecture - Intermediate Certification Course,big data architecture,Intermediate,Coursera,24
+Big Data Architecture - Advanced Certification Course,big data architecture,Advanced,Udemy,59
+Blockchain Architecture - Beginner Certification Course,blockchain architecture,Beginner,edX,43
+Blockchain Architecture - Intermediate Certification Course,blockchain architecture,Intermediate,Udemy,45
+Blockchain Architecture - Advanced Certification Course,blockchain architecture,Advanced,Udemy,31
+Bug Reporting - Beginner Certification Course,bug reporting,Beginner,Udemy,45
+Bug Reporting - Intermediate Certification Course,bug reporting,Intermediate,edX,28
+Bug Reporting - Advanced Certification Course,bug reporting,Advanced,edX,21
+Business Analysis - Beginner Certification Course,business analysis,Beginner,Udemy,39
+Business Analysis - Intermediate Certification Course,business analysis,Intermediate,Coursera,48
+Business Analysis - Advanced Certification Course,business analysis,Advanced,edX,53
+Business Impact - Beginner Certification Course,business impact,Beginner,Coursera,35
+Business Impact - Intermediate Certification Course,business impact,Intermediate,edX,48
+Business Impact - Advanced Certification Course,business impact,Advanced,edX,56
+C# - Beginner Certification Course,c#,Beginner,Coursera,59
+C# - Intermediate Certification Course,c#,Intermediate,Udemy,24
+C# - Advanced Certification Course,c#,Advanced,edX,48
+C++ - Beginner Certification Course,c++,Beginner,edX,28
+C++ - Intermediate Certification Course,c++,Intermediate,Coursera,48
+C++ - Advanced Certification Course,c++,Advanced,edX,52
+CI CD - Beginner Certification Course,ci cd,Beginner,edX,36
+CI CD - Intermediate Certification Course,ci cd,Intermediate,Coursera,46
+CI CD - Advanced Certification Course,ci cd,Advanced,edX,45
+CI CD Architecture - Beginner Certification Course,ci cd architecture,Beginner,Coursera,32
+CI CD Architecture - Intermediate Certification Course,ci cd architecture,Intermediate,edX,60
+CI CD Architecture - Advanced Certification Course,ci cd architecture,Advanced,Coursera,27
+CI CD Integration - Beginner Certification Course,ci cd integration,Beginner,Udemy,55
+CI CD Integration - Intermediate Certification Course,ci cd integration,Intermediate,Udemy,41
+CI CD Integration - Advanced Certification Course,ci cd integration,Advanced,Udemy,27
+CI/CD - Beginner Certification Course,ci/cd,Beginner,Coursera,26
+CI/CD - Intermediate Certification Course,ci/cd,Intermediate,Udemy,47
+CI/CD - Advanced Certification Course,ci/cd,Advanced,Coursera,37
+CSS - Beginner Certification Course,css,Beginner,Coursera,50
+CSS - Intermediate Certification Course,css,Intermediate,edX,32
+CSS - Advanced Certification Course,css,Advanced,Udemy,29
+Chain of Thought - Beginner Certification Course,chain of thought,Beginner,edX,21
+Chain of Thought - Intermediate Certification Course,chain of thought,Intermediate,Udemy,51
+Chain of Thought - Advanced Certification Course,chain of thought,Advanced,Coursera,31
+Cloud Architecture - Beginner Certification Course,cloud architecture,Beginner,Coursera,25
+Cloud Architecture - Intermediate Certification Course,cloud architecture,Intermediate,Coursera,41
+Cloud Architecture - Advanced Certification Course,cloud architecture,Advanced,Udemy,55
+Cloud Deployment - Beginner Certification Course,cloud deployment,Beginner,edX,54
+Cloud Deployment - Intermediate Certification Course,cloud deployment,Intermediate,Coursera,46
+Cloud Deployment - Advanced Certification Course,cloud deployment,Advanced,Coursera,44
+Cloud Infrastructure - Beginner Certification Course,cloud infrastructure,Beginner,Udemy,49
+Cloud Infrastructure - Intermediate Certification Course,cloud infrastructure,Intermediate,Udemy,37
+Cloud Infrastructure - Advanced Certification Course,cloud infrastructure,Advanced,Udemy,28
+Cloud Integration - Beginner Certification Course,cloud integration,Beginner,Coursera,43
+Cloud Integration - Intermediate Certification Course,cloud integration,Intermediate,edX,47
+Cloud Integration - Advanced Certification Course,cloud integration,Advanced,Coursera,43
+Cloud Native Apps - Beginner Certification Course,cloud native apps,Beginner,edX,27
+Cloud Native Apps - Intermediate Certification Course,cloud native apps,Intermediate,Udemy,56
+Cloud Native Apps - Advanced Certification Course,cloud native apps,Advanced,Udemy,44
+Cloud Security - Beginner Certification Course,cloud security,Beginner,edX,23
+Cloud Security - Intermediate Certification Course,cloud security,Intermediate,edX,40
+Cloud Security - Advanced Certification Course,cloud security,Advanced,Udemy,50
+Coaching - Beginner Certification Course,coaching,Beginner,Udemy,45
+Coaching - Intermediate Certification Course,coaching,Intermediate,Coursera,57
+Coaching - Advanced Certification Course,coaching,Advanced,edX,47
+Code Refactoring - Beginner Certification Course,code refactoring,Beginner,Udemy,35
+Code Refactoring - Intermediate Certification Course,code refactoring,Intermediate,Udemy,53
+Code Refactoring - Advanced Certification Course,code refactoring,Advanced,Coursera,38
+Color Theory - Beginner Certification Course,color theory,Beginner,Udemy,21
+Color Theory - Intermediate Certification Course,color theory,Intermediate,edX,28
+Color Theory - Advanced Certification Course,color theory,Advanced,edX,32
+Communication - Beginner Certification Course,communication,Beginner,Coursera,48
+Communication - Intermediate Certification Course,communication,Intermediate,Coursera,54
+Communication - Advanced Certification Course,communication,Advanced,Coursera,30
+Complex Requirements - Beginner Certification Course,complex requirements,Beginner,Udemy,25
+Complex Requirements - Intermediate Certification Course,complex requirements,Intermediate,edX,56
+Complex Requirements - Advanced Certification Course,complex requirements,Advanced,Coursera,48
+Component Architecture - Beginner Certification Course,component architecture,Beginner,Udemy,43
+Component Architecture - Intermediate Certification Course,component architecture,Intermediate,Udemy,57
+Component Architecture - Advanced Certification Course,component architecture,Advanced,Udemy,33
+Computer Vision - Beginner Certification Course,computer vision,Beginner,Coursera,42
+Computer Vision - Intermediate Certification Course,computer vision,Intermediate,Udemy,31
+Computer Vision - Advanced Certification Course,computer vision,Advanced,edX,53
+Cost Optimization - Beginner Certification Course,cost optimization,Beginner,Udemy,43
+Cost Optimization - Intermediate Certification Course,cost optimization,Intermediate,Udemy,59
+Cost Optimization - Advanced Certification Course,cost optimization,Advanced,edX,50
+Cross Platform Architecture - Beginner Certification Course,cross platform architecture,Beginner,Udemy,21
+Cross Platform Architecture - Intermediate Certification Course,cross platform architecture,Intermediate,Coursera,38
+Cross Platform Architecture - Advanced Certification Course,cross platform architecture,Advanced,Udemy,60
+Cross Platform UI - Beginner Certification Course,cross platform ui,Beginner,Coursera,25
+Cross Platform UI - Intermediate Certification Course,cross platform ui,Intermediate,Coursera,25
+Cross Platform UI - Advanced Certification Course,cross platform ui,Advanced,Coursera,36
+Cross Team Collaboration - Beginner Certification Course,cross team collaboration,Beginner,Udemy,24
+Cross Team Collaboration - Intermediate Certification Course,cross team collaboration,Intermediate,Coursera,25
+Cross Team Collaboration - Advanced Certification Course,cross team collaboration,Advanced,Coursera,48
+Cryptography - Beginner Certification Course,cryptography,Beginner,edX,46
+Cryptography - Intermediate Certification Course,cryptography,Intermediate,edX,36
+Cryptography - Advanced Certification Course,cryptography,Advanced,edX,59
+Dart - Beginner Certification Course,dart,Beginner,Udemy,41
+Dart - Intermediate Certification Course,dart,Intermediate,Coursera,44
+Dart - Advanced Certification Course,dart,Advanced,edX,26
+Data Modeling - Beginner Certification Course,data modeling,Beginner,Coursera,51
+Data Modeling - Intermediate Certification Course,data modeling,Intermediate,Udemy,59
+Data Modeling - Advanced Certification Course,data modeling,Advanced,edX,48
+Data Pipelines - Beginner Certification Course,data pipelines,Beginner,Coursera,52
+Data Pipelines - Intermediate Certification Course,data pipelines,Intermediate,Coursera,51
+Data Pipelines - Advanced Certification Course,data pipelines,Advanced,Coursera,28
+Data Structures - Beginner Certification Course,data structures,Beginner,Udemy,58
+Data Structures - Intermediate Certification Course,data structures,Intermediate,Coursera,51
+Data Structures - Advanced Certification Course,data structures,Advanced,edX,24
+Data Structures & Algorithms - Beginner Certification Course,data structures & algorithms,Beginner,Udemy,36
+Data Structures & Algorithms - Intermediate Certification Course,data structures & algorithms,Intermediate,Udemy,52
+Data Structures & Algorithms - Advanced Certification Course,data structures & algorithms,Advanced,Udemy,37
+Data Visualization - Beginner Certification Course,data visualization,Beginner,Coursera,23
+Data Visualization - Intermediate Certification Course,data visualization,Intermediate,Udemy,32
+Data Visualization - Advanced Certification Course,data visualization,Advanced,Udemy,54
+Data Warehousing - Beginner Certification Course,data warehousing,Beginner,Udemy,54
+Data Warehousing - Intermediate Certification Course,data warehousing,Intermediate,edX,34
+Data Warehousing - Advanced Certification Course,data warehousing,Advanced,Udemy,46
+Database Administration - Beginner Certification Course,database administration,Beginner,Udemy,29
+Database Administration - Intermediate Certification Course,database administration,Intermediate,Udemy,26
+Database Administration - Advanced Certification Course,database administration,Advanced,edX,39
+Database Architecture - Beginner Certification Course,database architecture,Beginner,edX,26
+Database Architecture - Intermediate Certification Course,database architecture,Intermediate,Udemy,24
+Database Architecture - Advanced Certification Course,database architecture,Advanced,Udemy,38
+Database Design - Beginner Certification Course,database design,Beginner,Coursera,41
+Database Design - Intermediate Certification Course,database design,Intermediate,Udemy,52
+Database Design - Advanced Certification Course,database design,Advanced,Udemy,45
+Database Scaling - Beginner Certification Course,database scaling,Beginner,Udemy,25
+Database Scaling - Intermediate Certification Course,database scaling,Intermediate,Udemy,58
+Database Scaling - Advanced Certification Course,database scaling,Advanced,Coursera,21
+Debugging - Beginner Certification Course,debugging,Beginner,edX,30
+Debugging - Intermediate Certification Course,debugging,Intermediate,Udemy,41
+Debugging - Advanced Certification Course,debugging,Advanced,edX,59
+Deep Learning - Beginner Certification Course,deep learning,Beginner,edX,42
+Deep Learning - Intermediate Certification Course,deep learning,Intermediate,Udemy,51
+Deep Learning - Advanced Certification Course,deep learning,Advanced,edX,50
+Deep Learning Architecture - Beginner Certification Course,deep learning architecture,Beginner,Coursera,36
+Deep Learning Architecture - Intermediate Certification Course,deep learning architecture,Intermediate,edX,48
+Deep Learning Architecture - Advanced Certification Course,deep learning architecture,Advanced,Udemy,46
+Defect Analysis - Beginner Certification Course,defect analysis,Beginner,Udemy,20
+Defect Analysis - Intermediate Certification Course,defect analysis,Intermediate,Coursera,48
+Defect Analysis - Advanced Certification Course,defect analysis,Advanced,Udemy,37
+Defect Tracking - Beginner Certification Course,defect tracking,Beginner,Udemy,25
+Defect Tracking - Intermediate Certification Course,defect tracking,Intermediate,edX,38
+Defect Tracking - Advanced Certification Course,defect tracking,Advanced,Udemy,59
+Deployment - Beginner Certification Course,deployment,Beginner,Coursera,29
+Deployment - Intermediate Certification Course,deployment,Intermediate,Udemy,34
+Deployment - Advanced Certification Course,deployment,Advanced,Coursera,52
+Design Patterns - Beginner Certification Course,design patterns,Beginner,edX,40
+Design Patterns - Intermediate Certification Course,design patterns,Intermediate,Udemy,50
+Design Patterns - Advanced Certification Course,design patterns,Advanced,Coursera,42
+Design Systems - Beginner Certification Course,design systems,Beginner,edX,22
+Design Systems - Intermediate Certification Course,design systems,Intermediate,edX,25
+Design Systems - Advanced Certification Course,design systems,Advanced,Coursera,34
+Design Thinking - Beginner Certification Course,design thinking,Beginner,Udemy,24
+Design Thinking - Intermediate Certification Course,design thinking,Intermediate,Udemy,28
+Design Thinking - Advanced Certification Course,design thinking,Advanced,edX,44
+Desktop Troubleshooting - Beginner Certification Course,desktop troubleshooting,Beginner,edX,42
+Desktop Troubleshooting - Intermediate Certification Course,desktop troubleshooting,Intermediate,Udemy,27
+Desktop Troubleshooting - Advanced Certification Course,desktop troubleshooting,Advanced,edX,25
+Diffusion Models - Beginner Certification Course,diffusion models,Beginner,Coursera,47
+Diffusion Models - Intermediate Certification Course,diffusion models,Intermediate,edX,36
+Diffusion Models - Advanced Certification Course,diffusion models,Advanced,edX,34
+Disaster Recovery - Beginner Certification Course,disaster recovery,Beginner,Udemy,47
+Disaster Recovery - Intermediate Certification Course,disaster recovery,Intermediate,edX,58
+Disaster Recovery - Advanced Certification Course,disaster recovery,Advanced,Coursera,58
+Distributed Systems - Beginner Certification Course,distributed systems,Beginner,Coursera,43
+Distributed Systems - Intermediate Certification Course,distributed systems,Intermediate,edX,32
+Distributed Systems - Advanced Certification Course,distributed systems,Advanced,Udemy,20
+Django - Beginner Certification Course,django,Beginner,Coursera,48
+Django - Intermediate Certification Course,django,Intermediate,Coursera,43
+Django - Advanced Certification Course,django,Advanced,edX,25
+Django REST Framework - Beginner Certification Course,django rest framework,Beginner,Udemy,29
+Django REST Framework - Intermediate Certification Course,django rest framework,Intermediate,edX,22
+Django REST Framework - Advanced Certification Course,django rest framework,Advanced,Udemy,38
+Docker - Beginner Certification Course,docker,Beginner,edX,45
+Docker - Intermediate Certification Course,docker,Intermediate,edX,57
+Docker - Advanced Certification Course,docker,Advanced,edX,51
+Documentation - Beginner Certification Course,documentation,Beginner,Udemy,27
+Documentation - Intermediate Certification Course,documentation,Intermediate,Coursera,40
+Documentation - Advanced Certification Course,documentation,Advanced,Udemy,44
+EC2 - Beginner Certification Course,ec2,Beginner,edX,30
+EC2 - Intermediate Certification Course,ec2,Intermediate,edX,50
+EC2 - Advanced Certification Course,ec2,Advanced,edX,58
+ETL - Beginner Certification Course,etl,Beginner,Coursera,59
+ETL - Intermediate Certification Course,etl,Intermediate,edX,23
+ETL - Advanced Certification Course,etl,Advanced,edX,26
+EVM - Beginner Certification Course,evm,Beginner,Coursera,56
+EVM - Intermediate Certification Course,evm,Intermediate,Coursera,41
+EVM - Advanced Certification Course,evm,Advanced,Coursera,21
+Embedded C - Beginner Certification Course,embedded c,Beginner,edX,25
+Embedded C - Intermediate Certification Course,embedded c,Intermediate,Coursera,39
+Embedded C - Advanced Certification Course,embedded c,Advanced,Coursera,28
+Encryption - Beginner Certification Course,encryption,Beginner,edX,27
+Encryption - Intermediate Certification Course,encryption,Intermediate,Coursera,45
+Encryption - Advanced Certification Course,encryption,Advanced,edX,31
+Enterprise Cloud Design - Beginner Certification Course,enterprise cloud design,Beginner,Udemy,36
+Enterprise Cloud Design - Intermediate Certification Course,enterprise cloud design,Intermediate,Coursera,46
+Enterprise Cloud Design - Advanced Certification Course,enterprise cloud design,Advanced,Coursera,34
+Enterprise Desktop Support - Beginner Certification Course,enterprise desktop support,Beginner,Coursera,60
+Enterprise Desktop Support - Intermediate Certification Course,enterprise desktop support,Intermediate,edX,41
+Enterprise Desktop Support - Advanced Certification Course,enterprise desktop support,Advanced,Coursera,52
+Enterprise Networking - Beginner Certification Course,enterprise networking,Beginner,Coursera,40
+Enterprise Networking - Intermediate Certification Course,enterprise networking,Intermediate,Udemy,36
+Enterprise Networking - Advanced Certification Course,enterprise networking,Advanced,Udemy,59
+Enterprise Oracle Management - Beginner Certification Course,enterprise oracle management,Beginner,Coursera,53
+Enterprise Oracle Management - Intermediate Certification Course,enterprise oracle management,Intermediate,Udemy,43
+Enterprise Oracle Management - Advanced Certification Course,enterprise oracle management,Advanced,edX,25
+Enterprise System Design - Beginner Certification Course,enterprise system design,Beginner,edX,46
+Enterprise System Design - Intermediate Certification Course,enterprise system design,Intermediate,edX,21
+Enterprise System Design - Advanced Certification Course,enterprise system design,Advanced,Udemy,56
+Enterprise System Management - Beginner Certification Course,enterprise system management,Beginner,Udemy,54
+Enterprise System Management - Intermediate Certification Course,enterprise system management,Intermediate,Coursera,58
+Enterprise System Management - Advanced Certification Course,enterprise system management,Advanced,Coursera,20
+Escalation Handling - Beginner Certification Course,escalation handling,Beginner,edX,20
+Escalation Handling - Intermediate Certification Course,escalation handling,Intermediate,Coursera,56
+Escalation Handling - Advanced Certification Course,escalation handling,Advanced,edX,22
+Ethereum - Beginner Certification Course,ethereum,Beginner,edX,32
+Ethereum - Intermediate Certification Course,ethereum,Intermediate,Coursera,30
+Ethereum - Advanced Certification Course,ethereum,Advanced,Udemy,40
+Ethical Hacking - Beginner Certification Course,ethical hacking,Beginner,Coursera,36
+Ethical Hacking - Intermediate Certification Course,ethical hacking,Intermediate,Udemy,47
+Ethical Hacking - Advanced Certification Course,ethical hacking,Advanced,Coursera,58
+Evaluation Frameworks - Beginner Certification Course,evaluation frameworks,Beginner,Coursera,35
+Evaluation Frameworks - Intermediate Certification Course,evaluation frameworks,Intermediate,Udemy,43
+Evaluation Frameworks - Advanced Certification Course,evaluation frameworks,Advanced,Coursera,44
+Event Driven Systems - Beginner Certification Course,event driven systems,Beginner,edX,27
+Event Driven Systems - Intermediate Certification Course,event driven systems,Intermediate,Coursera,47
+Event Driven Systems - Advanced Certification Course,event driven systems,Advanced,edX,25
+Excel - Beginner Certification Course,excel,Beginner,edX,45
+Excel - Intermediate Certification Course,excel,Intermediate,Udemy,39
+Excel - Advanced Certification Course,excel,Advanced,Udemy,50
+Exploit Development - Beginner Certification Course,exploit development,Beginner,Udemy,35
+Exploit Development - Intermediate Certification Course,exploit development,Intermediate,Udemy,48
+Exploit Development - Advanced Certification Course,exploit development,Advanced,Udemy,39
+Exploitation Tools - Beginner Certification Course,exploitation tools,Beginner,Coursera,21
+Exploitation Tools - Intermediate Certification Course,exploitation tools,Intermediate,Udemy,34
+Exploitation Tools - Advanced Certification Course,exploitation tools,Advanced,Udemy,57
+Express.js - Beginner Certification Course,express.js,Beginner,Udemy,25
+Express.js - Intermediate Certification Course,express.js,Intermediate,Coursera,33
+Express.js - Advanced Certification Course,express.js,Advanced,edX,59
+Feature Engineering - Beginner Certification Course,feature engineering,Beginner,Udemy,39
+Feature Engineering - Intermediate Certification Course,feature engineering,Intermediate,edX,47
+Feature Engineering - Advanced Certification Course,feature engineering,Advanced,edX,48
+Few Shot Learning - Beginner Certification Course,few shot learning,Beginner,Udemy,44
+Few Shot Learning - Intermediate Certification Course,few shot learning,Intermediate,edX,29
+Few Shot Learning - Advanced Certification Course,few shot learning,Advanced,edX,54
+Figma - Beginner Certification Course,figma,Beginner,Coursera,54
+Figma - Intermediate Certification Course,figma,Intermediate,Coursera,52
+Figma - Advanced Certification Course,figma,Advanced,Coursera,57
+Fine Tuning - Beginner Certification Course,fine tuning,Beginner,Udemy,34
+Fine Tuning - Intermediate Certification Course,fine tuning,Intermediate,edX,58
+Fine Tuning - Advanced Certification Course,fine tuning,Advanced,Coursera,20
+Firebase - Beginner Certification Course,firebase,Beginner,Udemy,27
+Firebase - Intermediate Certification Course,firebase,Intermediate,edX,49
+Firebase - Advanced Certification Course,firebase,Advanced,edX,46
+Firewalls - Beginner Certification Course,firewalls,Beginner,edX,20
+Firewalls - Intermediate Certification Course,firewalls,Intermediate,edX,37
+Firewalls - Advanced Certification Course,firewalls,Advanced,edX,37
+Firmware Design - Beginner Certification Course,firmware design,Beginner,Udemy,47
+Firmware Design - Intermediate Certification Course,firmware design,Intermediate,edX,49
+Firmware Design - Advanced Certification Course,firmware design,Advanced,Udemy,53
+Flask - Beginner Certification Course,flask,Beginner,edX,57
+Flask - Intermediate Certification Course,flask,Intermediate,Coursera,26
+Flask - Advanced Certification Course,flask,Advanced,Udemy,57
+Flutter - Beginner Certification Course,flutter,Beginner,Coursera,21
+Flutter - Intermediate Certification Course,flutter,Intermediate,Udemy,52
+Flutter - Advanced Certification Course,flutter,Advanced,edX,30
+Frontend Architecture - Beginner Certification Course,frontend architecture,Beginner,Udemy,27
+Frontend Architecture - Intermediate Certification Course,frontend architecture,Intermediate,Coursera,28
+Frontend Architecture - Advanced Certification Course,frontend architecture,Advanced,Udemy,25
+Frontend Backend Architecture - Beginner Certification Course,frontend backend architecture,Beginner,Udemy,42
+Frontend Backend Architecture - Intermediate Certification Course,frontend backend architecture,Intermediate,Udemy,53
+Frontend Backend Architecture - Advanced Certification Course,frontend backend architecture,Advanced,edX,52
+GCP Architecture - Beginner Certification Course,gcp architecture,Beginner,edX,34
+GCP Architecture - Intermediate Certification Course,gcp architecture,Intermediate,edX,55
+GCP Architecture - Advanced Certification Course,gcp architecture,Advanced,Coursera,47
+GPU Computing - Beginner Certification Course,gpu computing,Beginner,Coursera,26
+GPU Computing - Intermediate Certification Course,gpu computing,Intermediate,edX,50
+GPU Computing - Advanced Certification Course,gpu computing,Advanced,Coursera,40
+Game Engine Architecture - Beginner Certification Course,game engine architecture,Beginner,Coursera,47
+Game Engine Architecture - Intermediate Certification Course,game engine architecture,Intermediate,edX,25
+Game Engine Architecture - Advanced Certification Course,game engine architecture,Advanced,Udemy,48
+Game Physics - Beginner Certification Course,game physics,Beginner,Udemy,29
+Game Physics - Intermediate Certification Course,game physics,Intermediate,Udemy,45
+Game Physics - Advanced Certification Course,game physics,Advanced,Coursera,46
+Gas Optimization - Beginner Certification Course,gas optimization,Beginner,Udemy,26
+Gas Optimization - Intermediate Certification Course,gas optimization,Intermediate,Udemy,27
+Gas Optimization - Advanced Certification Course,gas optimization,Advanced,edX,49
+Generative Models - Beginner Certification Course,generative models,Beginner,Coursera,54
+Generative Models - Intermediate Certification Course,generative models,Intermediate,edX,20
+Generative Models - Advanced Certification Course,generative models,Advanced,Coursera,35
+Git - Beginner Certification Course,git,Beginner,Udemy,30
+Git - Intermediate Certification Course,git,Intermediate,Coursera,42
+Git - Advanced Certification Course,git,Advanced,Udemy,58
+Governance - Beginner Certification Course,governance,Beginner,Coursera,35
+Governance - Intermediate Certification Course,governance,Intermediate,Udemy,56
+Governance - Advanced Certification Course,governance,Advanced,edX,20
+Graphics Programming - Beginner Certification Course,graphics programming,Beginner,edX,37
+Graphics Programming - Intermediate Certification Course,graphics programming,Intermediate,Coursera,45
+Graphics Programming - Advanced Certification Course,graphics programming,Advanced,Udemy,35
+Growth Strategy - Beginner Certification Course,growth strategy,Beginner,edX,34
+Growth Strategy - Intermediate Certification Course,growth strategy,Intermediate,Coursera,30
+Growth Strategy - Advanced Certification Course,growth strategy,Advanced,Coursera,33
+HTML - Beginner Certification Course,html,Beginner,edX,45
+HTML - Intermediate Certification Course,html,Intermediate,Udemy,51
+HTML - Advanced Certification Course,html,Advanced,edX,46
+Hadoop - Beginner Certification Course,hadoop,Beginner,Udemy,54
+Hadoop - Intermediate Certification Course,hadoop,Intermediate,Coursera,56
+Hadoop - Advanced Certification Course,hadoop,Advanced,edX,41
+Hardware Interfaces - Beginner Certification Course,hardware interfaces,Beginner,Udemy,60
+Hardware Interfaces - Intermediate Certification Course,hardware interfaces,Intermediate,edX,52
+Hardware Interfaces - Advanced Certification Course,hardware interfaces,Advanced,edX,43
+Hardware Management - Beginner Certification Course,hardware management,Beginner,Coursera,32
+Hardware Management - Intermediate Certification Course,hardware management,Intermediate,edX,27
+Hardware Management - Advanced Certification Course,hardware management,Advanced,Udemy,46
+Hardware Optimization - Beginner Certification Course,hardware optimization,Beginner,Coursera,42
+Hardware Optimization - Intermediate Certification Course,hardware optimization,Intermediate,Coursera,25
+Hardware Optimization - Advanced Certification Course,hardware optimization,Advanced,Udemy,41
+Hardware Support - Beginner Certification Course,hardware support,Beginner,Coursera,31
+Hardware Support - Intermediate Certification Course,hardware support,Intermediate,edX,20
+Hardware Support - Advanced Certification Course,hardware support,Advanced,Coursera,52
+Hibernate - Beginner Certification Course,hibernate,Beginner,Udemy,44
+Hibernate - Intermediate Certification Course,hibernate,Intermediate,Coursera,25
+Hibernate - Advanced Certification Course,hibernate,Advanced,Udemy,34
+High Availability - Beginner Certification Course,high availability,Beginner,edX,31
+High Availability - Intermediate Certification Course,high availability,Intermediate,Udemy,33
+High Availability - Advanced Certification Course,high availability,Advanced,edX,47
+IAM - Beginner Certification Course,iam,Beginner,edX,35
+IAM - Intermediate Certification Course,iam,Intermediate,Coursera,51
+IAM - Advanced Certification Course,iam,Advanced,Coursera,29
+IT Operations - Beginner Certification Course,it operations,Beginner,Udemy,21
+IT Operations - Intermediate Certification Course,it operations,Intermediate,Udemy,41
+IT Operations - Advanced Certification Course,it operations,Advanced,edX,30
+Image Processing - Beginner Certification Course,image processing,Beginner,Coursera,40
+Image Processing - Intermediate Certification Course,image processing,Intermediate,edX,40
+Image Processing - Advanced Certification Course,image processing,Advanced,edX,59
+Incident Leadership - Beginner Certification Course,incident leadership,Beginner,edX,50
+Incident Leadership - Intermediate Certification Course,incident leadership,Intermediate,Coursera,42
+Incident Leadership - Advanced Certification Course,incident leadership,Advanced,Udemy,46
+Incident Management - Beginner Certification Course,incident management,Beginner,Coursera,48
+Incident Management - Intermediate Certification Course,incident management,Intermediate,Udemy,31
+Incident Management - Advanced Certification Course,incident management,Advanced,Coursera,38
+Incident Response - Beginner Certification Course,incident response,Beginner,Udemy,30
+Incident Response - Intermediate Certification Course,incident response,Intermediate,Coursera,39
+Incident Response - Advanced Certification Course,incident response,Advanced,Udemy,55
+Indexing - Beginner Certification Course,indexing,Beginner,edX,55
+Indexing - Intermediate Certification Course,indexing,Intermediate,Udemy,44
+Indexing - Advanced Certification Course,indexing,Advanced,Udemy,58
+Inference Optimization - Beginner Certification Course,inference optimization,Beginner,Udemy,30
+Inference Optimization - Intermediate Certification Course,inference optimization,Intermediate,edX,20
+Inference Optimization - Advanced Certification Course,inference optimization,Advanced,Coursera,44
+Infrastructure Knowledge - Beginner Certification Course,infrastructure knowledge,Beginner,Coursera,24
+Infrastructure Knowledge - Intermediate Certification Course,infrastructure knowledge,Intermediate,Udemy,38
+Infrastructure Knowledge - Advanced Certification Course,infrastructure knowledge,Advanced,Udemy,44
+Infrastructure Support - Beginner Certification Course,infrastructure support,Beginner,Coursera,57
+Infrastructure Support - Intermediate Certification Course,infrastructure support,Intermediate,Coursera,31
+Infrastructure Support - Advanced Certification Course,infrastructure support,Advanced,Udemy,27
+Infrastructure as Code - Beginner Certification Course,infrastructure as code,Beginner,Coursera,20
+Infrastructure as Code - Intermediate Certification Course,infrastructure as code,Intermediate,Udemy,42
+Infrastructure as Code - Advanced Certification Course,infrastructure as code,Advanced,Udemy,39
+Integration Strategy - Beginner Certification Course,integration strategy,Beginner,Udemy,39
+Integration Strategy - Intermediate Certification Course,integration strategy,Intermediate,edX,27
+Integration Strategy - Advanced Certification Course,integration strategy,Advanced,edX,20
+Issue Resolution - Beginner Certification Course,issue resolution,Beginner,edX,59
+Issue Resolution - Intermediate Certification Course,issue resolution,Intermediate,edX,41
+Issue Resolution - Advanced Certification Course,issue resolution,Advanced,edX,44
+JPA - Beginner Certification Course,jpa,Beginner,edX,49
+JPA - Intermediate Certification Course,jpa,Intermediate,Udemy,57
+JPA - Advanced Certification Course,jpa,Advanced,edX,35
+JVM Tuning - Beginner Certification Course,jvm tuning,Beginner,Udemy,54
+JVM Tuning - Intermediate Certification Course,jvm tuning,Intermediate,edX,36
+JVM Tuning - Advanced Certification Course,jvm tuning,Advanced,Coursera,55
+Java - Beginner Certification Course,java,Beginner,Udemy,48
+Java - Intermediate Certification Course,java,Intermediate,Coursera,55
+Java - Advanced Certification Course,java,Advanced,edX,53
+JavaScript - Beginner Certification Course,javascript,Beginner,Udemy,36
+JavaScript - Intermediate Certification Course,javascript,Intermediate,Coursera,29
+JavaScript - Advanced Certification Course,javascript,Advanced,Udemy,60
+Jira - Beginner Certification Course,jira,Beginner,Udemy,44
+Jira - Intermediate Certification Course,jira,Intermediate,Udemy,53
+Jira - Advanced Certification Course,jira,Advanced,edX,21
+Kanban - Beginner Certification Course,kanban,Beginner,Coursera,57
+Kanban - Intermediate Certification Course,kanban,Intermediate,Coursera,28
+Kanban - Advanced Certification Course,kanban,Advanced,Udemy,49
+Kotlin - Beginner Certification Course,kotlin,Beginner,edX,31
+Kotlin - Intermediate Certification Course,kotlin,Intermediate,Udemy,50
+Kotlin - Advanced Certification Course,kotlin,Advanced,Udemy,44
+Kubernetes - Beginner Certification Course,kubernetes,Beginner,edX,41
+Kubernetes - Intermediate Certification Course,kubernetes,Intermediate,Udemy,49
+Kubernetes - Advanced Certification Course,kubernetes,Advanced,edX,34
+LLM Architecture - Beginner Certification Course,llm architecture,Beginner,Coursera,54
+LLM Architecture - Intermediate Certification Course,llm architecture,Intermediate,Coursera,36
+LLM Architecture - Advanced Certification Course,llm architecture,Advanced,edX,30
+LLM Optimization - Beginner Certification Course,llm optimization,Beginner,edX,35
+LLM Optimization - Intermediate Certification Course,llm optimization,Intermediate,edX,30
+LLM Optimization - Advanced Certification Course,llm optimization,Advanced,Coursera,38
+Laravel - Beginner Certification Course,laravel,Beginner,Coursera,43
+Laravel - Intermediate Certification Course,laravel,Intermediate,Coursera,38
+Laravel - Advanced Certification Course,laravel,Advanced,Coursera,53
+Laravel Architecture - Beginner Certification Course,laravel architecture,Beginner,edX,32
+Laravel Architecture - Intermediate Certification Course,laravel architecture,Intermediate,edX,22
+Laravel Architecture - Advanced Certification Course,laravel architecture,Advanced,Coursera,60
+Large Language Models - Beginner Certification Course,large language models,Beginner,Coursera,27
+Large Language Models - Intermediate Certification Course,large language models,Intermediate,Udemy,46
+Large Language Models - Advanced Certification Course,large language models,Advanced,Udemy,20
+Large Scale Delivery - Beginner Certification Course,large scale delivery,Beginner,Udemy,31
+Large Scale Delivery - Intermediate Certification Course,large scale delivery,Intermediate,Udemy,34
+Large Scale Delivery - Advanced Certification Course,large scale delivery,Advanced,edX,36
+Linux - Beginner Certification Course,linux,Beginner,edX,46
+Linux - Intermediate Certification Course,linux,Intermediate,Coursera,29
+Linux - Advanced Certification Course,linux,Advanced,Coursera,54
+Linux Automation - Beginner Certification Course,linux automation,Beginner,Coursera,32
+Linux Automation - Intermediate Certification Course,linux automation,Intermediate,edX,40
+Linux Automation - Advanced Certification Course,linux automation,Advanced,edX,24
+Low Level Debugging - Beginner Certification Course,low level debugging,Beginner,Udemy,43
+Low Level Debugging - Intermediate Certification Course,low level debugging,Intermediate,Udemy,38
+Low Level Debugging - Advanced Certification Course,low level debugging,Advanced,Coursera,38
+MVC - Beginner Certification Course,mvc,Beginner,edX,22
+MVC - Intermediate Certification Course,mvc,Intermediate,Udemy,30
+MVC - Advanced Certification Course,mvc,Advanced,Udemy,35
+Machine Learning - Beginner Certification Course,machine learning,Beginner,Udemy,60
+Machine Learning - Intermediate Certification Course,machine learning,Intermediate,Udemy,33
+Machine Learning - Advanced Certification Course,machine learning,Advanced,edX,42
+Manual Test Planning - Beginner Certification Course,manual test planning,Beginner,Coursera,28
+Manual Test Planning - Intermediate Certification Course,manual test planning,Intermediate,Coursera,40
+Manual Test Planning - Advanced Certification Course,manual test planning,Advanced,Udemy,54
+Manual Testing - Beginner Certification Course,manual testing,Beginner,Udemy,36
+Manual Testing - Intermediate Certification Course,manual testing,Intermediate,edX,25
+Manual Testing - Advanced Certification Course,manual testing,Advanced,Coursera,60
+Memory Management - Beginner Certification Course,memory management,Beginner,Coursera,36
+Memory Management - Intermediate Certification Course,memory management,Intermediate,Coursera,30
+Memory Management - Advanced Certification Course,memory management,Advanced,Coursera,31
+Memory Optimization - Beginner Certification Course,memory optimization,Beginner,Udemy,39
+Memory Optimization - Intermediate Certification Course,memory optimization,Intermediate,edX,37
+Memory Optimization - Advanced Certification Course,memory optimization,Advanced,Udemy,23
+Mentoring - Beginner Certification Course,mentoring,Beginner,edX,37
+Mentoring - Intermediate Certification Course,mentoring,Intermediate,Udemy,39
+Mentoring - Advanced Certification Course,mentoring,Advanced,Udemy,38
+Metasploit - Beginner Certification Course,metasploit,Beginner,Coursera,40
+Metasploit - Intermediate Certification Course,metasploit,Intermediate,edX,53
+Metasploit - Advanced Certification Course,metasploit,Advanced,edX,33
+Metrics - Beginner Certification Course,metrics,Beginner,Udemy,48
+Metrics - Intermediate Certification Course,metrics,Intermediate,Udemy,29
+Metrics - Advanced Certification Course,metrics,Advanced,edX,49
+Microcontrollers - Beginner Certification Course,microcontrollers,Beginner,Coursera,55
+Microcontrollers - Intermediate Certification Course,microcontrollers,Intermediate,Coursera,60
+Microcontrollers - Advanced Certification Course,microcontrollers,Advanced,Udemy,53
+Microservices - Beginner Certification Course,microservices,Beginner,Udemy,20
+Microservices - Intermediate Certification Course,microservices,Intermediate,Coursera,54
+Microservices - Advanced Certification Course,microservices,Advanced,Udemy,34
+Mobile Architecture - Beginner Certification Course,mobile architecture,Beginner,Udemy,44
+Mobile Architecture - Intermediate Certification Course,mobile architecture,Intermediate,Coursera,38
+Mobile Architecture - Advanced Certification Course,mobile architecture,Advanced,Udemy,29
+Mobile UI - Beginner Certification Course,mobile ui,Beginner,Coursera,25
+Mobile UI - Intermediate Certification Course,mobile ui,Intermediate,Coursera,27
+Mobile UI - Advanced Certification Course,mobile ui,Advanced,Udemy,48
+Mobile UI Design - Beginner Certification Course,mobile ui design,Beginner,Udemy,48
+Mobile UI Design - Intermediate Certification Course,mobile ui design,Intermediate,Coursera,38
+Mobile UI Design - Advanced Certification Course,mobile ui design,Advanced,Udemy,34
+Model Architecture - Beginner Certification Course,model architecture,Beginner,Udemy,59
+Model Architecture - Intermediate Certification Course,model architecture,Intermediate,Coursera,48
+Model Architecture - Advanced Certification Course,model architecture,Advanced,Udemy,48
+Model Deployment - Beginner Certification Course,model deployment,Beginner,Udemy,35
+Model Deployment - Intermediate Certification Course,model deployment,Intermediate,Udemy,32
+Model Deployment - Advanced Certification Course,model deployment,Advanced,Udemy,28
+Model Evaluation - Beginner Certification Course,model evaluation,Beginner,Coursera,47
+Model Evaluation - Intermediate Certification Course,model evaluation,Intermediate,Udemy,39
+Model Evaluation - Advanced Certification Course,model evaluation,Advanced,Udemy,23
+Model Fine Tuning - Beginner Certification Course,model fine tuning,Beginner,Udemy,31
+Model Fine Tuning - Intermediate Certification Course,model fine tuning,Intermediate,Udemy,46
+Model Fine Tuning - Advanced Certification Course,model fine tuning,Advanced,Coursera,59
+Model Optimization - Beginner Certification Course,model optimization,Beginner,edX,30
+Model Optimization - Intermediate Certification Course,model optimization,Intermediate,Coursera,24
+Model Optimization - Advanced Certification Course,model optimization,Advanced,Udemy,24
+MongoDB - Beginner Certification Course,mongodb,Beginner,Coursera,33
+MongoDB - Intermediate Certification Course,mongodb,Intermediate,Udemy,23
+MongoDB - Advanced Certification Course,mongodb,Advanced,edX,49
+Monitoring - Beginner Certification Course,monitoring,Beginner,Coursera,32
+Monitoring - Intermediate Certification Course,monitoring,Intermediate,Udemy,20
+Monitoring - Advanced Certification Course,monitoring,Advanced,Udemy,43
+Monitoring Architecture - Beginner Certification Course,monitoring architecture,Beginner,Coursera,27
+Monitoring Architecture - Intermediate Certification Course,monitoring architecture,Intermediate,Coursera,36
+Monitoring Architecture - Advanced Certification Course,monitoring architecture,Advanced,edX,21
+Multi Cloud Strategy - Beginner Certification Course,multi cloud strategy,Beginner,Coursera,45
+Multi Cloud Strategy - Intermediate Certification Course,multi cloud strategy,Intermediate,Coursera,37
+Multi Cloud Strategy - Advanced Certification Course,multi cloud strategy,Advanced,edX,49
+Multithreading - Beginner Certification Course,multithreading,Beginner,edX,20
+Multithreading - Intermediate Certification Course,multithreading,Intermediate,Coursera,46
+Multithreading - Advanced Certification Course,multithreading,Advanced,edX,38
+MySQL - Beginner Certification Course,mysql,Beginner,edX,33
+MySQL - Intermediate Certification Course,mysql,Intermediate,Coursera,28
+MySQL - Advanced Certification Course,mysql,Advanced,Udemy,36
+MySQL Scaling - Beginner Certification Course,mysql scaling,Beginner,edX,58
+MySQL Scaling - Intermediate Certification Course,mysql scaling,Intermediate,edX,52
+MySQL Scaling - Advanced Certification Course,mysql scaling,Advanced,Coursera,53
+NLP - Beginner Certification Course,nlp,Beginner,edX,38
+NLP - Intermediate Certification Course,nlp,Intermediate,Udemy,42
+NLP - Advanced Certification Course,nlp,Advanced,Coursera,50
+Native Integration - Beginner Certification Course,native integration,Beginner,edX,60
+Native Integration - Intermediate Certification Course,native integration,Intermediate,edX,51
+Native Integration - Advanced Certification Course,native integration,Advanced,Coursera,58
+Network Architecture - Beginner Certification Course,network architecture,Beginner,Udemy,35
+Network Architecture - Intermediate Certification Course,network architecture,Intermediate,edX,56
+Network Architecture - Advanced Certification Course,network architecture,Advanced,Coursera,42
+Network Configuration - Beginner Certification Course,network configuration,Beginner,Udemy,26
+Network Configuration - Intermediate Certification Course,network configuration,Intermediate,Udemy,48
+Network Configuration - Advanced Certification Course,network configuration,Advanced,edX,26
+Network Security - Beginner Certification Course,network security,Beginner,Coursera,32
+Network Security - Intermediate Certification Course,network security,Intermediate,Udemy,29
+Network Security - Advanced Certification Course,network security,Advanced,edX,43
+Networking - Beginner Certification Course,networking,Beginner,Coursera,28
+Networking - Intermediate Certification Course,networking,Intermediate,edX,58
+Networking - Advanced Certification Course,networking,Advanced,Coursera,33
+Neural Networks - Beginner Certification Course,neural networks,Beginner,Udemy,42
+Neural Networks - Intermediate Certification Course,neural networks,Intermediate,Coursera,32
+Neural Networks - Advanced Certification Course,neural networks,Advanced,Coursera,53
+NoSQL - Beginner Certification Course,nosql,Beginner,Udemy,48
+NoSQL - Intermediate Certification Course,nosql,Intermediate,edX,42
+NoSQL - Advanced Certification Course,nosql,Advanced,edX,33
+NoSQL Architecture - Beginner Certification Course,nosql architecture,Beginner,Udemy,46
+NoSQL Architecture - Intermediate Certification Course,nosql architecture,Intermediate,edX,37
+NoSQL Architecture - Advanced Certification Course,nosql architecture,Advanced,Udemy,33
+Node.js - Beginner Certification Course,node.js,Beginner,edX,55
+Node.js - Intermediate Certification Course,node.js,Intermediate,Coursera,32
+Node.js - Advanced Certification Course,node.js,Advanced,edX,28
+OOP - Beginner Certification Course,oop,Beginner,Udemy,45
+OOP - Intermediate Certification Course,oop,Intermediate,Coursera,46
+OOP - Advanced Certification Course,oop,Advanced,edX,24
+ORM Optimization - Beginner Certification Course,orm optimization,Beginner,Udemy,22
+ORM Optimization - Intermediate Certification Course,orm optimization,Intermediate,edX,48
+ORM Optimization - Advanced Certification Course,orm optimization,Advanced,Udemy,36
+Observability - Beginner Certification Course,observability,Beginner,Udemy,45
+Observability - Intermediate Certification Course,observability,Intermediate,Udemy,23
+Observability - Advanced Certification Course,observability,Advanced,edX,21
+OpenCV - Beginner Certification Course,opencv,Beginner,edX,40
+OpenCV - Intermediate Certification Course,opencv,Intermediate,edX,32
+OpenCV - Advanced Certification Course,opencv,Advanced,Coursera,32
+Operational Excellence - Beginner Certification Course,operational excellence,Beginner,edX,49
+Operational Excellence - Intermediate Certification Course,operational excellence,Intermediate,edX,43
+Operational Excellence - Advanced Certification Course,operational excellence,Advanced,Udemy,35
+Optimization - Beginner Certification Course,optimization,Beginner,edX,43
+Optimization - Intermediate Certification Course,optimization,Intermediate,edX,22
+Optimization - Advanced Certification Course,optimization,Advanced,Udemy,52
+Oracle Database - Beginner Certification Course,oracle database,Beginner,edX,54
+Oracle Database - Intermediate Certification Course,oracle database,Intermediate,edX,36
+Oracle Database - Advanced Certification Course,oracle database,Advanced,Coursera,20
+Organizational Agility - Beginner Certification Course,organizational agility,Beginner,Coursera,23
+Organizational Agility - Intermediate Certification Course,organizational agility,Intermediate,Coursera,28
+Organizational Agility - Advanced Certification Course,organizational agility,Advanced,Udemy,59
+PHP - Beginner Certification Course,php,Beginner,Udemy,39
+PHP - Intermediate Certification Course,php,Intermediate,edX,44
+PHP - Advanced Certification Course,php,Advanced,Udemy,60
+PL SQL - Beginner Certification Course,pl sql,Beginner,Coursera,56
+PL SQL - Intermediate Certification Course,pl sql,Intermediate,edX,58
+PL SQL - Advanced Certification Course,pl sql,Advanced,Coursera,41
+Pandas - Beginner Certification Course,pandas,Beginner,edX,42
+Pandas - Intermediate Certification Course,pandas,Intermediate,edX,58
+Pandas - Advanced Certification Course,pandas,Advanced,edX,41
+Penetration Testing - Beginner Certification Course,penetration testing,Beginner,edX,26
+Penetration Testing - Intermediate Certification Course,penetration testing,Intermediate,edX,32
+Penetration Testing - Advanced Certification Course,penetration testing,Advanced,edX,33
+Performance Optimization - Beginner Certification Course,performance optimization,Beginner,Coursera,50
+Performance Optimization - Intermediate Certification Course,performance optimization,Intermediate,edX,26
+Performance Optimization - Advanced Certification Course,performance optimization,Advanced,Coursera,34
+Performance Tuning - Beginner Certification Course,performance tuning,Beginner,Coursera,22
+Performance Tuning - Intermediate Certification Course,performance tuning,Intermediate,Coursera,49
+Performance Tuning - Advanced Certification Course,performance tuning,Advanced,Coursera,41
+Physics Engines - Beginner Certification Course,physics engines,Beginner,Udemy,53
+Physics Engines - Intermediate Certification Course,physics engines,Intermediate,Coursera,27
+Physics Engines - Advanced Certification Course,physics engines,Advanced,edX,45
+PostgreSQL - Beginner Certification Course,postgresql,Beginner,Coursera,22
+PostgreSQL - Intermediate Certification Course,postgresql,Intermediate,Udemy,27
+PostgreSQL - Advanced Certification Course,postgresql,Advanced,Udemy,43
+Power BI - Beginner Certification Course,power bi,Beginner,edX,34
+Power BI - Intermediate Certification Course,power bi,Intermediate,Coursera,27
+Power BI - Advanced Certification Course,power bi,Advanced,edX,56
+PowerShell - Beginner Certification Course,powershell,Beginner,Udemy,46
+PowerShell - Intermediate Certification Course,powershell,Intermediate,edX,40
+PowerShell - Advanced Certification Course,powershell,Advanced,edX,59
+PowerShell Automation - Beginner Certification Course,powershell automation,Beginner,Udemy,56
+PowerShell Automation - Intermediate Certification Course,powershell automation,Intermediate,Udemy,42
+PowerShell Automation - Advanced Certification Course,powershell automation,Advanced,Udemy,27
+Product Design Strategy - Beginner Certification Course,product design strategy,Beginner,Coursera,44
+Product Design Strategy - Intermediate Certification Course,product design strategy,Intermediate,Udemy,36
+Product Design Strategy - Advanced Certification Course,product design strategy,Advanced,edX,53
+Product Strategy - Beginner Certification Course,product strategy,Beginner,Udemy,44
+Product Strategy - Intermediate Certification Course,product strategy,Intermediate,edX,59
+Product Strategy - Advanced Certification Course,product strategy,Advanced,Coursera,38
+Product Vision - Beginner Certification Course,product vision,Beginner,Coursera,45
+Product Vision - Intermediate Certification Course,product vision,Intermediate,edX,35
+Product Vision - Advanced Certification Course,product vision,Advanced,Udemy,48
+Production Deployment - Beginner Certification Course,production deployment,Beginner,Udemy,49
+Production Deployment - Intermediate Certification Course,production deployment,Intermediate,Coursera,44
+Production Deployment - Advanced Certification Course,production deployment,Advanced,Udemy,46
+Production Systems - Beginner Certification Course,production systems,Beginner,Udemy,28
+Production Systems - Intermediate Certification Course,production systems,Intermediate,Coursera,28
+Production Systems - Advanced Certification Course,production systems,Advanced,Coursera,39
+Project Planning - Beginner Certification Course,project planning,Beginner,edX,21
+Project Planning - Intermediate Certification Course,project planning,Intermediate,Udemy,54
+Project Planning - Advanced Certification Course,project planning,Advanced,Coursera,53
+Prompt Design - Beginner Certification Course,prompt design,Beginner,edX,34
+Prompt Design - Intermediate Certification Course,prompt design,Intermediate,Coursera,51
+Prompt Design - Advanced Certification Course,prompt design,Advanced,edX,24
+Prototyping - Beginner Certification Course,prototyping,Beginner,Coursera,25
+Prototyping - Intermediate Certification Course,prototyping,Intermediate,Coursera,50
+Prototyping - Advanced Certification Course,prototyping,Advanced,Udemy,21
+PyTorch - Beginner Certification Course,pytorch,Beginner,Coursera,48
+PyTorch - Intermediate Certification Course,pytorch,Intermediate,Udemy,49
+PyTorch - Advanced Certification Course,pytorch,Advanced,edX,41
+Python - Beginner Certification Course,python,Beginner,Coursera,40
+Python - Intermediate Certification Course,python,Intermediate,edX,27
+Python - Advanced Certification Course,python,Advanced,Udemy,59
+Quality Metrics - Beginner Certification Course,quality metrics,Beginner,edX,55
+Quality Metrics - Intermediate Certification Course,quality metrics,Intermediate,Udemy,32
+Quality Metrics - Advanced Certification Course,quality metrics,Advanced,Udemy,46
+Query Optimization - Beginner Certification Course,query optimization,Beginner,Coursera,46
+Query Optimization - Intermediate Certification Course,query optimization,Intermediate,Coursera,41
+Query Optimization - Advanced Certification Course,query optimization,Advanced,Udemy,42
+RDS - Beginner Certification Course,rds,Beginner,edX,30
+RDS - Intermediate Certification Course,rds,Intermediate,edX,33
+RDS - Advanced Certification Course,rds,Advanced,edX,47
+REST APIs - Beginner Certification Course,rest apis,Beginner,Udemy,47
+REST APIs - Intermediate Certification Course,rest apis,Intermediate,edX,22
+REST APIs - Advanced Certification Course,rest apis,Advanced,Coursera,56
+RTOS - Beginner Certification Course,rtos,Beginner,edX,25
+RTOS - Intermediate Certification Course,rtos,Intermediate,Udemy,44
+RTOS - Advanced Certification Course,rtos,Advanced,Coursera,36
+React - Beginner Certification Course,react,Beginner,Udemy,52
+React - Intermediate Certification Course,react,Intermediate,Coursera,35
+React - Advanced Certification Course,react,Advanced,Udemy,21
+React Native - Beginner Certification Course,react native,Beginner,Udemy,30
+React Native - Intermediate Certification Course,react native,Intermediate,Udemy,21
+React Native - Advanced Certification Course,react native,Advanced,Coursera,24
+Recovery - Beginner Certification Course,recovery,Beginner,Coursera,50
+Recovery - Intermediate Certification Course,recovery,Intermediate,Udemy,36
+Recovery - Advanced Certification Course,recovery,Advanced,edX,60
+Red Team Operations - Beginner Certification Course,red team operations,Beginner,Udemy,53
+Red Team Operations - Intermediate Certification Course,red team operations,Intermediate,Udemy,23
+Red Team Operations - Advanced Certification Course,red team operations,Advanced,edX,23
+Redux - Beginner Certification Course,redux,Beginner,edX,26
+Redux - Intermediate Certification Course,redux,Intermediate,Udemy,48
+Redux - Advanced Certification Course,redux,Advanced,edX,33
+Regression Testing - Beginner Certification Course,regression testing,Beginner,edX,42
+Regression Testing - Intermediate Certification Course,regression testing,Intermediate,edX,20
+Regression Testing - Advanced Certification Course,regression testing,Advanced,edX,52
+Reliability Engineering - Beginner Certification Course,reliability engineering,Beginner,Coursera,20
+Reliability Engineering - Intermediate Certification Course,reliability engineering,Intermediate,Udemy,45
+Reliability Engineering - Advanced Certification Course,reliability engineering,Advanced,Udemy,39
+Replication - Beginner Certification Course,replication,Beginner,Coursera,43
+Replication - Intermediate Certification Course,replication,Intermediate,edX,23
+Replication - Advanced Certification Course,replication,Advanced,edX,29
+Reporting - Beginner Certification Course,reporting,Beginner,edX,28
+Reporting - Intermediate Certification Course,reporting,Intermediate,edX,51
+Reporting - Advanced Certification Course,reporting,Advanced,Coursera,43
+Requirements Documentation - Beginner Certification Course,requirements documentation,Beginner,Coursera,50
+Requirements Documentation - Intermediate Certification Course,requirements documentation,Intermediate,edX,48
+Requirements Documentation - Advanced Certification Course,requirements documentation,Advanced,Udemy,50
+Requirements Gathering - Beginner Certification Course,requirements gathering,Beginner,Coursera,32
+Requirements Gathering - Intermediate Certification Course,requirements gathering,Intermediate,edX,33
+Requirements Gathering - Advanced Certification Course,requirements gathering,Advanced,edX,32
+Research Translation - Beginner Certification Course,research translation,Beginner,edX,58
+Research Translation - Intermediate Certification Course,research translation,Intermediate,Coursera,30
+Research Translation - Advanced Certification Course,research translation,Advanced,Coursera,38
+Responsive Design - Beginner Certification Course,responsive design,Beginner,Udemy,29
+Responsive Design - Intermediate Certification Course,responsive design,Intermediate,edX,48
+Responsive Design - Advanced Certification Course,responsive design,Advanced,Udemy,46
+Risk Based Testing - Beginner Certification Course,risk based testing,Beginner,Coursera,34
+Risk Based Testing - Intermediate Certification Course,risk based testing,Intermediate,edX,50
+Risk Based Testing - Advanced Certification Course,risk based testing,Advanced,edX,44
+Risk Management - Beginner Certification Course,risk management,Beginner,Coursera,55
+Risk Management - Intermediate Certification Course,risk management,Intermediate,Udemy,43
+Risk Management - Advanced Certification Course,risk management,Advanced,edX,60
+Risk Mitigation - Beginner Certification Course,risk mitigation,Beginner,Udemy,41
+Risk Mitigation - Intermediate Certification Course,risk mitigation,Intermediate,Udemy,46
+Risk Mitigation - Advanced Certification Course,risk mitigation,Advanced,Coursera,42
+Risk Reporting - Beginner Certification Course,risk reporting,Beginner,Udemy,34
+Risk Reporting - Intermediate Certification Course,risk reporting,Intermediate,edX,39
+Risk Reporting - Advanced Certification Course,risk reporting,Advanced,Coursera,38
+Roadmapping - Beginner Certification Course,roadmapping,Beginner,Udemy,21
+Roadmapping - Intermediate Certification Course,roadmapping,Intermediate,edX,37
+Roadmapping - Advanced Certification Course,roadmapping,Advanced,edX,36
+Root Cause Analysis - Beginner Certification Course,root cause analysis,Beginner,Coursera,29
+Root Cause Analysis - Intermediate Certification Course,root cause analysis,Intermediate,edX,26
+Root Cause Analysis - Advanced Certification Course,root cause analysis,Advanced,Udemy,44
+Routing - Beginner Certification Course,routing,Beginner,Udemy,47
+Routing - Intermediate Certification Course,routing,Intermediate,Udemy,26
+Routing - Advanced Certification Course,routing,Advanced,Coursera,43
+RxJS - Beginner Certification Course,rxjs,Beginner,edX,53
+RxJS - Intermediate Certification Course,rxjs,Intermediate,edX,25
+RxJS - Advanced Certification Course,rxjs,Advanced,Coursera,46
+S3 - Beginner Certification Course,s3,Beginner,edX,45
+S3 - Intermediate Certification Course,s3,Intermediate,edX,22
+S3 - Advanced Certification Course,s3,Advanced,edX,37
+SDLC - Beginner Certification Course,sdlc,Beginner,Coursera,35
+SDLC - Intermediate Certification Course,sdlc,Intermediate,Udemy,38
+SDLC - Advanced Certification Course,sdlc,Advanced,Coursera,35
+SEO - Beginner Certification Course,seo,Beginner,Coursera,51
+SEO - Intermediate Certification Course,seo,Intermediate,Udemy,40
+SEO - Advanced Certification Course,seo,Advanced,edX,22
+SIEM - Beginner Certification Course,siem,Beginner,edX,20
+SIEM - Intermediate Certification Course,siem,Intermediate,edX,22
+SIEM - Advanced Certification Course,siem,Advanced,edX,48
+SIEM Architecture - Beginner Certification Course,siem architecture,Beginner,Coursera,34
+SIEM Architecture - Intermediate Certification Course,siem architecture,Intermediate,edX,57
+SIEM Architecture - Advanced Certification Course,siem architecture,Advanced,Udemy,57
+SOC Operations - Beginner Certification Course,soc operations,Beginner,edX,53
+SOC Operations - Intermediate Certification Course,soc operations,Intermediate,Udemy,59
+SOC Operations - Advanced Certification Course,soc operations,Advanced,Udemy,56
+SQL - Beginner Certification Course,sql,Beginner,edX,38
+SQL - Intermediate Certification Course,sql,Intermediate,Udemy,44
+SQL - Advanced Certification Course,sql,Advanced,edX,25
+SQL Basics - Beginner Certification Course,sql basics,Beginner,edX,41
+SQL Basics - Intermediate Certification Course,sql basics,Intermediate,Coursera,55
+SQL Basics - Advanced Certification Course,sql basics,Advanced,edX,40
+SQL Server - Beginner Certification Course,sql server,Beginner,Udemy,33
+SQL Server - Intermediate Certification Course,sql server,Intermediate,Udemy,24
+SQL Server - Advanced Certification Course,sql server,Advanced,edX,26
+SQLAlchemy - Beginner Certification Course,sqlalchemy,Beginner,Coursera,34
+SQLAlchemy - Intermediate Certification Course,sqlalchemy,Intermediate,Udemy,50
+SQLAlchemy - Advanced Certification Course,sqlalchemy,Advanced,Udemy,56
+STL - Beginner Certification Course,stl,Beginner,Coursera,26
+STL - Intermediate Certification Course,stl,Intermediate,Coursera,42
+STL - Advanced Certification Course,stl,Advanced,Udemy,29
+Scala - Beginner Certification Course,scala,Beginner,Udemy,49
+Scala - Intermediate Certification Course,scala,Intermediate,Coursera,36
+Scala - Advanced Certification Course,scala,Advanced,Udemy,37
+Scalability - Beginner Certification Course,scalability,Beginner,Coursera,60
+Scalability - Intermediate Certification Course,scalability,Intermediate,edX,27
+Scalability - Advanced Certification Course,scalability,Advanced,Udemy,27
+Scalable APIs - Beginner Certification Course,scalable apis,Beginner,Udemy,51
+Scalable APIs - Intermediate Certification Course,scalable apis,Intermediate,Coursera,58
+Scalable APIs - Advanced Certification Course,scalable apis,Advanced,Udemy,50
+Scalable Data Pipelines - Beginner Certification Course,scalable data pipelines,Beginner,Udemy,32
+Scalable Data Pipelines - Intermediate Certification Course,scalable data pipelines,Intermediate,edX,59
+Scalable Data Pipelines - Advanced Certification Course,scalable data pipelines,Advanced,Coursera,42
+Scalable Deployment - Beginner Certification Course,scalable deployment,Beginner,Udemy,59
+Scalable Deployment - Intermediate Certification Course,scalable deployment,Intermediate,edX,56
+Scalable Deployment - Advanced Certification Course,scalable deployment,Advanced,Coursera,25
+Scaling - Beginner Certification Course,scaling,Beginner,Udemy,30
+Scaling - Intermediate Certification Course,scaling,Intermediate,Udemy,44
+Scaling - Advanced Certification Course,scaling,Advanced,edX,51
+Scheduling - Beginner Certification Course,scheduling,Beginner,Coursera,29
+Scheduling - Intermediate Certification Course,scheduling,Intermediate,Coursera,38
+Scheduling - Advanced Certification Course,scheduling,Advanced,Udemy,36
+Scrum - Beginner Certification Course,scrum,Beginner,edX,20
+Scrum - Intermediate Certification Course,scrum,Intermediate,edX,47
+Scrum - Advanced Certification Course,scrum,Advanced,Coursera,21
+Scrum Framework - Beginner Certification Course,scrum framework,Beginner,Coursera,25
+Scrum Framework - Intermediate Certification Course,scrum framework,Intermediate,Coursera,45
+Scrum Framework - Advanced Certification Course,scrum framework,Advanced,edX,21
+Scrum Leadership - Beginner Certification Course,scrum leadership,Beginner,edX,40
+Scrum Leadership - Intermediate Certification Course,scrum leadership,Intermediate,edX,31
+Scrum Leadership - Advanced Certification Course,scrum leadership,Advanced,Udemy,52
+Secure System Design - Beginner Certification Course,secure system design,Beginner,edX,26
+Secure System Design - Intermediate Certification Course,secure system design,Intermediate,Udemy,36
+Secure System Design - Advanced Certification Course,secure system design,Advanced,Coursera,49
+Security - Beginner Certification Course,security,Beginner,edX,34
+Security - Intermediate Certification Course,security,Intermediate,Udemy,55
+Security - Advanced Certification Course,security,Advanced,Udemy,48
+Security Hardening - Beginner Certification Course,security hardening,Beginner,Udemy,24
+Security Hardening - Intermediate Certification Course,security hardening,Intermediate,Coursera,35
+Security Hardening - Advanced Certification Course,security hardening,Advanced,Coursera,48
+Selenium - Beginner Certification Course,selenium,Beginner,edX,56
+Selenium - Intermediate Certification Course,selenium,Intermediate,Udemy,51
+Selenium - Advanced Certification Course,selenium,Advanced,Coursera,31
+Service Discovery - Beginner Certification Course,service discovery,Beginner,Coursera,52
+Service Discovery - Intermediate Certification Course,service discovery,Intermediate,Coursera,53
+Service Discovery - Advanced Certification Course,service discovery,Advanced,Coursera,38
+Shell Scripting - Beginner Certification Course,shell scripting,Beginner,Udemy,39
+Shell Scripting - Intermediate Certification Course,shell scripting,Intermediate,edX,26
+Shell Scripting - Advanced Certification Course,shell scripting,Advanced,Coursera,22
+Smart Contract Security - Beginner Certification Course,smart contract security,Beginner,edX,22
+Smart Contract Security - Intermediate Certification Course,smart contract security,Intermediate,Udemy,50
+Smart Contract Security - Advanced Certification Course,smart contract security,Advanced,Coursera,56
+Smart Contracts - Beginner Certification Course,smart contracts,Beginner,Coursera,55
+Smart Contracts - Intermediate Certification Course,smart contracts,Intermediate,Udemy,56
+Smart Contracts - Advanced Certification Course,smart contracts,Advanced,edX,41
+Software Design - Beginner Certification Course,software design,Beginner,Coursera,27
+Software Design - Intermediate Certification Course,software design,Intermediate,Coursera,26
+Software Design - Advanced Certification Course,software design,Advanced,Coursera,20
+Software Testing - Beginner Certification Course,software testing,Beginner,edX,33
+Software Testing - Intermediate Certification Course,software testing,Intermediate,edX,44
+Software Testing - Advanced Certification Course,software testing,Advanced,Udemy,30
+Solidity - Beginner Certification Course,solidity,Beginner,edX,29
+Solidity - Intermediate Certification Course,solidity,Intermediate,edX,21
+Solidity - Advanced Certification Course,solidity,Advanced,edX,22
+Spark - Beginner Certification Course,spark,Beginner,Udemy,54
+Spark - Intermediate Certification Course,spark,Intermediate,edX,29
+Spark - Advanced Certification Course,spark,Advanced,Udemy,37
+Spark Optimization - Beginner Certification Course,spark optimization,Beginner,Udemy,36
+Spark Optimization - Intermediate Certification Course,spark optimization,Intermediate,Coursera,52
+Spark Optimization - Advanced Certification Course,spark optimization,Advanced,Coursera,21
+Spring - Beginner Certification Course,spring,Beginner,edX,49
+Spring - Intermediate Certification Course,spring,Intermediate,Udemy,39
+Spring - Advanced Certification Course,spring,Advanced,Coursera,26
+Spring Boot - Beginner Certification Course,spring boot,Beginner,Coursera,32
+Spring Boot - Intermediate Certification Course,spring boot,Intermediate,Coursera,20
+Spring Boot - Advanced Certification Course,spring boot,Advanced,edX,60
+Stakeholder Communication - Beginner Certification Course,stakeholder communication,Beginner,Udemy,48
+Stakeholder Communication - Intermediate Certification Course,stakeholder communication,Intermediate,Coursera,33
+Stakeholder Communication - Advanced Certification Course,stakeholder communication,Advanced,edX,27
+Stakeholder Leadership - Beginner Certification Course,stakeholder leadership,Beginner,Coursera,44
+Stakeholder Leadership - Intermediate Certification Course,stakeholder leadership,Intermediate,Coursera,52
+Stakeholder Leadership - Advanced Certification Course,stakeholder leadership,Advanced,Coursera,25
+Stakeholder Management - Beginner Certification Course,stakeholder management,Beginner,Udemy,30
+Stakeholder Management - Intermediate Certification Course,stakeholder management,Intermediate,edX,25
+Stakeholder Management - Advanced Certification Course,stakeholder management,Advanced,Udemy,39
+State Management - Beginner Certification Course,state management,Beginner,Coursera,32
+State Management - Intermediate Certification Course,state management,Intermediate,Udemy,24
+State Management - Advanced Certification Course,state management,Advanced,edX,28
+Statistics - Beginner Certification Course,statistics,Beginner,Udemy,54
+Statistics - Intermediate Certification Course,statistics,Intermediate,Coursera,33
+Statistics - Advanced Certification Course,statistics,Advanced,Udemy,47
+Stored Procedures - Beginner Certification Course,stored procedures,Beginner,Udemy,39
+Stored Procedures - Intermediate Certification Course,stored procedures,Intermediate,Coursera,47
+Stored Procedures - Advanced Certification Course,stored procedures,Advanced,Coursera,28
+Strategic Business Analysis - Beginner Certification Course,strategic business analysis,Beginner,Udemy,41
+Strategic Business Analysis - Intermediate Certification Course,strategic business analysis,Intermediate,edX,33
+Strategic Business Analysis - Advanced Certification Course,strategic business analysis,Advanced,Coursera,40
+Swift - Beginner Certification Course,swift,Beginner,Udemy,40
+Swift - Intermediate Certification Course,swift,Intermediate,Udemy,50
+Swift - Advanced Certification Course,swift,Advanced,Coursera,26
+Switching - Beginner Certification Course,switching,Beginner,edX,31
+Switching - Intermediate Certification Course,switching,Intermediate,edX,45
+Switching - Advanced Certification Course,switching,Advanced,Coursera,52
+System Administration - Beginner Certification Course,system administration,Beginner,Coursera,60
+System Administration - Intermediate Certification Course,system administration,Intermediate,Udemy,45
+System Administration - Advanced Certification Course,system administration,Advanced,Coursera,39
+System Analysis - Beginner Certification Course,system analysis,Beginner,Udemy,45
+System Analysis - Intermediate Certification Course,system analysis,Intermediate,Coursera,30
+System Analysis - Advanced Certification Course,system analysis,Advanced,Coursera,33
+System Design - Beginner Certification Course,system design,Beginner,edX,50
+System Design - Intermediate Certification Course,system design,Intermediate,Coursera,51
+System Design - Advanced Certification Course,system design,Advanced,Udemy,40
+System Integration - Beginner Certification Course,system integration,Beginner,Udemy,33
+System Integration - Intermediate Certification Course,system integration,Intermediate,Coursera,25
+System Integration - Advanced Certification Course,system integration,Advanced,edX,30
+System Level Design - Beginner Certification Course,system level design,Beginner,edX,34
+System Level Design - Intermediate Certification Course,system level design,Intermediate,Coursera,60
+System Level Design - Advanced Certification Course,system level design,Advanced,edX,59
+TCP/IP - Beginner Certification Course,tcp/ip,Beginner,edX,60
+TCP/IP - Intermediate Certification Course,tcp/ip,Intermediate,Coursera,55
+TCP/IP - Advanced Certification Course,tcp/ip,Advanced,Udemy,55
+Tableau - Beginner Certification Course,tableau,Beginner,Coursera,29
+Tableau - Intermediate Certification Course,tableau,Intermediate,Udemy,29
+Tableau - Advanced Certification Course,tableau,Advanced,edX,55
+Team Coaching - Beginner Certification Course,team coaching,Beginner,Coursera,37
+Team Coaching - Intermediate Certification Course,team coaching,Intermediate,Udemy,53
+Team Coaching - Advanced Certification Course,team coaching,Advanced,Coursera,20
+Team Facilitation - Beginner Certification Course,team facilitation,Beginner,Coursera,35
+Team Facilitation - Intermediate Certification Course,team facilitation,Intermediate,Coursera,21
+Team Facilitation - Advanced Certification Course,team facilitation,Advanced,edX,32
+Technical Leadership - Beginner Certification Course,technical leadership,Beginner,Coursera,41
+Technical Leadership - Intermediate Certification Course,technical leadership,Intermediate,Coursera,43
+Technical Leadership - Advanced Certification Course,technical leadership,Advanced,Udemy,60
+Technical Support - Beginner Certification Course,technical support,Beginner,Udemy,51
+Technical Support - Intermediate Certification Course,technical support,Intermediate,Udemy,58
+Technical Support - Advanced Certification Course,technical support,Advanced,Udemy,47
+TensorFlow - Beginner Certification Course,tensorflow,Beginner,Coursera,54
+TensorFlow - Intermediate Certification Course,tensorflow,Intermediate,edX,50
+TensorFlow - Advanced Certification Course,tensorflow,Advanced,Coursera,38
+Terraform - Beginner Certification Course,terraform,Beginner,edX,49
+Terraform - Intermediate Certification Course,terraform,Intermediate,Udemy,39
+Terraform - Advanced Certification Course,terraform,Advanced,Coursera,35
+Test Automation - Beginner Certification Course,test automation,Beginner,edX,54
+Test Automation - Intermediate Certification Course,test automation,Intermediate,edX,20
+Test Automation - Advanced Certification Course,test automation,Advanced,edX,28
+Test Case Writing - Beginner Certification Course,test case writing,Beginner,Udemy,44
+Test Case Writing - Intermediate Certification Course,test case writing,Intermediate,Udemy,25
+Test Case Writing - Advanced Certification Course,test case writing,Advanced,Udemy,43
+Test Cases - Beginner Certification Course,test cases,Beginner,Udemy,30
+Test Cases - Intermediate Certification Course,test cases,Intermediate,Coursera,29
+Test Cases - Advanced Certification Course,test cases,Advanced,Coursera,35
+Test Planning - Beginner Certification Course,test planning,Beginner,Coursera,22
+Test Planning - Intermediate Certification Course,test planning,Intermediate,Udemy,58
+Test Planning - Advanced Certification Course,test planning,Advanced,Coursera,31
+Test Scenarios - Beginner Certification Course,test scenarios,Beginner,Udemy,20
+Test Scenarios - Intermediate Certification Course,test scenarios,Intermediate,Coursera,43
+Test Scenarios - Advanced Certification Course,test scenarios,Advanced,Coursera,44
+Test Strategy - Beginner Certification Course,test strategy,Beginner,edX,37
+Test Strategy - Intermediate Certification Course,test strategy,Intermediate,edX,23
+Test Strategy - Advanced Certification Course,test strategy,Advanced,Coursera,45
+Testing - Beginner Certification Course,testing,Beginner,edX,28
+Testing - Intermediate Certification Course,testing,Intermediate,Coursera,43
+Testing - Advanced Certification Course,testing,Advanced,Coursera,56
+Text Processing - Beginner Certification Course,text processing,Beginner,Udemy,56
+Text Processing - Intermediate Certification Course,text processing,Intermediate,edX,59
+Text Processing - Advanced Certification Course,text processing,Advanced,edX,34
+Threat Analysis - Beginner Certification Course,threat analysis,Beginner,edX,53
+Threat Analysis - Intermediate Certification Course,threat analysis,Intermediate,Udemy,22
+Threat Analysis - Advanced Certification Course,threat analysis,Advanced,edX,21
+Threat Hunting - Beginner Certification Course,threat hunting,Beginner,Udemy,40
+Threat Hunting - Intermediate Certification Course,threat hunting,Intermediate,Udemy,37
+Threat Hunting - Advanced Certification Course,threat hunting,Advanced,Udemy,57
+Threat Intelligence - Beginner Certification Course,threat intelligence,Beginner,edX,59
+Threat Intelligence - Intermediate Certification Course,threat intelligence,Intermediate,Coursera,57
+Threat Intelligence - Advanced Certification Course,threat intelligence,Advanced,Coursera,35
+Ticket Escalation - Beginner Certification Course,ticket escalation,Beginner,Udemy,53
+Ticket Escalation - Intermediate Certification Course,ticket escalation,Intermediate,edX,50
+Ticket Escalation - Advanced Certification Course,ticket escalation,Advanced,edX,35
+Ticket Management - Beginner Certification Course,ticket management,Beginner,Udemy,39
+Ticket Management - Intermediate Certification Course,ticket management,Intermediate,Coursera,48
+Ticket Management - Advanced Certification Course,ticket management,Advanced,edX,32
+Ticketing Systems - Beginner Certification Course,ticketing systems,Beginner,Coursera,59
+Ticketing Systems - Intermediate Certification Course,ticketing systems,Intermediate,Udemy,32
+Ticketing Systems - Advanced Certification Course,ticketing systems,Advanced,edX,34
+Transformation Coaching - Beginner Certification Course,transformation coaching,Beginner,Coursera,41
+Transformation Coaching - Intermediate Certification Course,transformation coaching,Intermediate,edX,44
+Transformation Coaching - Advanced Certification Course,transformation coaching,Advanced,edX,55
+Transformers - Beginner Certification Course,transformers,Beginner,Coursera,44
+Transformers - Intermediate Certification Course,transformers,Intermediate,Udemy,32
+Transformers - Advanced Certification Course,transformers,Advanced,Coursera,54
+Troubleshooting - Beginner Certification Course,troubleshooting,Beginner,Udemy,53
+Troubleshooting - Intermediate Certification Course,troubleshooting,Intermediate,edX,49
+Troubleshooting - Advanced Certification Course,troubleshooting,Advanced,Udemy,24
+TypeScript - Beginner Certification Course,typescript,Beginner,Udemy,44
+TypeScript - Intermediate Certification Course,typescript,Intermediate,edX,21
+TypeScript - Advanced Certification Course,typescript,Advanced,Udemy,55
+UI Design - Beginner Certification Course,ui design,Beginner,Udemy,31
+UI Design - Intermediate Certification Course,ui design,Intermediate,edX,57
+UI Design - Advanced Certification Course,ui design,Advanced,Coursera,60
+UI Strategy - Beginner Certification Course,ui strategy,Beginner,Udemy,47
+UI Strategy - Intermediate Certification Course,ui strategy,Intermediate,edX,29
+UI Strategy - Advanced Certification Course,ui strategy,Advanced,Coursera,27
+UI UX - Beginner Certification Course,ui ux,Beginner,Udemy,44
+UI UX - Intermediate Certification Course,ui ux,Intermediate,Coursera,40
+UI UX - Advanced Certification Course,ui ux,Advanced,Coursera,38
+UI UX Design - Beginner Certification Course,ui ux design,Beginner,Coursera,56
+UI UX Design - Intermediate Certification Course,ui ux design,Intermediate,edX,51
+UI UX Design - Advanced Certification Course,ui ux design,Advanced,Coursera,27
+UML - Beginner Certification Course,uml,Beginner,Udemy,30
+UML - Intermediate Certification Course,uml,Intermediate,edX,52
+UML - Advanced Certification Course,uml,Advanced,edX,26
+UX Research - Beginner Certification Course,ux research,Beginner,Coursera,56
+UX Research - Intermediate Certification Course,ux research,Intermediate,edX,39
+UX Research - Advanced Certification Course,ux research,Advanced,Coursera,33
+UX Strategy - Beginner Certification Course,ux strategy,Beginner,edX,41
+UX Strategy - Intermediate Certification Course,ux strategy,Intermediate,edX,29
+UX Strategy - Advanced Certification Course,ux strategy,Advanced,Coursera,55
+Unity - Beginner Certification Course,unity,Beginner,Udemy,37
+Unity - Intermediate Certification Course,unity,Intermediate,Udemy,48
+Unity - Advanced Certification Course,unity,Advanced,Udemy,34
+Unreal Engine - Beginner Certification Course,unreal engine,Beginner,edX,28
+Unreal Engine - Intermediate Certification Course,unreal engine,Intermediate,Udemy,24
+Unreal Engine - Advanced Certification Course,unreal engine,Advanced,Udemy,35
+Usability Testing - Beginner Certification Course,usability testing,Beginner,edX,43
+Usability Testing - Intermediate Certification Course,usability testing,Intermediate,Udemy,42
+Usability Testing - Advanced Certification Course,usability testing,Advanced,Udemy,54
+User Research - Beginner Certification Course,user research,Beginner,edX,58
+User Research - Intermediate Certification Course,user research,Intermediate,edX,43
+User Research - Advanced Certification Course,user research,Advanced,Coursera,57
+User Research Leadership - Beginner Certification Course,user research leadership,Beginner,Coursera,60
+User Research Leadership - Intermediate Certification Course,user research leadership,Intermediate,Udemy,21
+User Research Leadership - Advanced Certification Course,user research leadership,Advanced,Udemy,28
+VPN - Beginner Certification Course,vpn,Beginner,Udemy,40
+VPN - Intermediate Certification Course,vpn,Intermediate,Coursera,40
+VPN - Advanced Certification Course,vpn,Advanced,Coursera,46
+Vector Databases - Beginner Certification Course,vector databases,Beginner,edX,60
+Vector Databases - Intermediate Certification Course,vector databases,Intermediate,Udemy,48
+Vector Databases - Advanced Certification Course,vector databases,Advanced,edX,30
+Version Control - Beginner Certification Course,version control,Beginner,Coursera,36
+Version Control - Intermediate Certification Course,version control,Intermediate,Udemy,34
+Version Control - Advanced Certification Course,version control,Advanced,Udemy,45
+Vue.js - Beginner Certification Course,vue.js,Beginner,edX,25
+Vue.js - Intermediate Certification Course,vue.js,Intermediate,edX,24
+Vue.js - Advanced Certification Course,vue.js,Advanced,edX,52
+Vuex - Beginner Certification Course,vuex,Beginner,Coursera,60
+Vuex - Intermediate Certification Course,vuex,Intermediate,Coursera,23
+Vuex - Advanced Certification Course,vuex,Advanced,Udemy,40
+Vulnerability Assessment - Beginner Certification Course,vulnerability assessment,Beginner,Coursera,48
+Vulnerability Assessment - Intermediate Certification Course,vulnerability assessment,Intermediate,Coursera,54
+Vulnerability Assessment - Advanced Certification Course,vulnerability assessment,Advanced,Udemy,21
+Web APIs - Beginner Certification Course,web apis,Beginner,Udemy,39
+Web APIs - Intermediate Certification Course,web apis,Intermediate,Coursera,34
+Web APIs - Advanced Certification Course,web apis,Advanced,Coursera,31
+Web Architecture - Beginner Certification Course,web architecture,Beginner,Udemy,50
+Web Architecture - Intermediate Certification Course,web architecture,Intermediate,edX,46
+Web Architecture - Advanced Certification Course,web architecture,Advanced,Udemy,48
+Web Hosting - Beginner Certification Course,web hosting,Beginner,edX,43
+Web Hosting - Intermediate Certification Course,web hosting,Intermediate,edX,43
+Web Hosting - Advanced Certification Course,web hosting,Advanced,edX,58
+Web Security - Beginner Certification Course,web security,Beginner,Coursera,28
+Web Security - Intermediate Certification Course,web security,Intermediate,edX,45
+Web Security - Advanced Certification Course,web security,Advanced,Udemy,23
+Web3 - Beginner Certification Course,web3,Beginner,Coursera,30
+Web3 - Intermediate Certification Course,web3,Intermediate,edX,58
+Web3 - Advanced Certification Course,web3,Advanced,Coursera,21
+Windows - Beginner Certification Course,windows,Beginner,edX,34
+Windows - Intermediate Certification Course,windows,Intermediate,Coursera,22
+Windows - Advanced Certification Course,windows,Advanced,Coursera,54
+Windows OS - Beginner Certification Course,windows os,Beginner,Udemy,21
+Windows OS - Intermediate Certification Course,windows os,Intermediate,edX,22
+Windows OS - Advanced Certification Course,windows os,Advanced,edX,22
+Windows Server - Beginner Certification Course,windows server,Beginner,Udemy,26
+Windows Server - Intermediate Certification Course,windows server,Intermediate,Udemy,30
+Windows Server - Advanced Certification Course,windows server,Advanced,edX,20
+Windows Server Architecture - Beginner Certification Course,windows server architecture,Beginner,Coursera,41
+Windows Server Architecture - Intermediate Certification Course,windows server architecture,Intermediate,edX,27
+Windows Server Architecture - Advanced Certification Course,windows server architecture,Advanced,edX,41
+Wireframing - Beginner Certification Course,wireframing,Beginner,edX,30
+Wireframing - Intermediate Certification Course,wireframing,Intermediate,Udemy,41
+Wireframing - Advanced Certification Course,wireframing,Advanced,Coursera,54
+XML Layouts - Beginner Certification Course,xml layouts,Beginner,Coursera,60
+XML Layouts - Intermediate Certification Course,xml layouts,Intermediate,Udemy,30
+XML Layouts - Advanced Certification Course,xml layouts,Advanced,edX,48
+Xcode - Beginner Certification Course,xcode,Beginner,Coursera,32
+Xcode - Intermediate Certification Course,xcode,Intermediate,edX,41
+Xcode - Advanced Certification Course,xcode,Advanced,edX,33
+iOS Architecture - Beginner Certification Course,ios architecture,Beginner,Udemy,27
+iOS Architecture - Intermediate Certification Course,ios architecture,Intermediate,edX,57
+iOS Architecture - Advanced Certification Course,ios architecture,Advanced,Coursera,23
+iOS SDK - Beginner Certification Course,ios sdk,Beginner,Udemy,27
+iOS SDK - Intermediate Certification Course,ios sdk,Intermediate,Coursera,47
+iOS SDK - Advanced Certification Course,ios sdk,Advanced,Udemy,33
